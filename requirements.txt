@@ -1,0 +1,7 @@
+streamlit>=1.35.0
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+plotly>=5.18
+# only needed to run the automated tests
+pytest>=7.4
